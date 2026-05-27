@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploaderrync",
+        "uuid": 16322254,
+        "checksum": "qdpoj"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
